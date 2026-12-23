@@ -1,6 +1,6 @@
 use serde::Deserialize;
 
-pub const CONFIG_FILE_NAME: &str = "docked.toml";
+pub const CONFIG_FILE_NAME: &str = "sail.toml";
 
 #[derive(Debug, Deserialize)]
 pub enum ProjectLanguage {
