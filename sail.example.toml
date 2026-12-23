@@ -1,0 +1,13 @@
+[project]
+name = "Test Project"
+version = 1.0
+language = "C++"
+compiler = "default" # GCC, G++, MSVC, CLANG, or default
+standard = 17 # 89, 90, 99, 11, 14, 17, 20, 23, or 26
+link_flags = []
+include_dirs = []
+
+[[dependencies]]
+name = "googletest"
+git_url = "https://github.com/google/googletest.git"
+git_tag = "703bd9caab50b139428cea1aaff9974ebee5742e"
